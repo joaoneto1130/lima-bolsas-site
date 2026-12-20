@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lima Bolsas — Design Autêntico</title>
+<meta name="description" content="Lima Bolsas — Bolsas femininas e unissex com design autêntico. Couro legítimo, acabamento premium.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="grad-rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b5854a"/><stop offset="100%" stop-color="#d4c4a8"/>
+    </linearGradient>
+    <g id="lima-icon"><g fill="none" stroke="url(#grad-rose)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 52 C20 30 30 22 50 22 C70 22 80 30 80 52"/><rect x="16" y="52" width="68" height="12" rx="3"/><path d="M35 22 C35 12 40 6 50 6 C60 6 65 12 65 22"/></g></g>
+    <g id="lima-light"><g fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 52 C20 30 30 22 50 22 C70 22 80 30 80 52"/><rect x="16" y="52" width="68" height="12" rx="3"/><path d="M35 22 C35 12 40 6 50 6 C60 6 65 12 65 22"/></g></g>
+  </defs>
+</svg>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker"><div class="ticker-track"><span>Frete grátis acima de R$ 299</span><span class="ticker-dot">✦</span><span>Compre pelo chat e retire na loja</span><span class="ticker-dot">✦</span><span>7% off no Pix</span><span class="ticker-dot">✦</span><span>Parcele em até 10x sem juros</span><span class="ticker-dot">✦</span><span>Nova coleção em couro legítimo</span><span class="ticker-dot">✦</span><span>Frete grátis acima de R$ 299</span><span class="ticker-dot">✦</span><span>Compre pelo chat e retire na loja</span><span class="ticker-dot">✦</span><span>7% off no Pix</span><span class="ticker-dot">✦</span><span>Parcele em até 10x sem juros</span><span class="ticker-dot">✦</span></div></div>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<input type="checkbox" id="menu-chk" hidden>
+<nav class="drawer" id="drawer-nav">
+  <div class="drawer-head"><svg viewBox="0 0 100 70" class="drawer-logo"><use href="#lima-icon"/></svg><span class="drawer-brand">LIMA</span></div>
+  <div class="drawer-links">
+    <a href="#novidades">Novidades</a><a href="#categorias">Femininas</a><a href="#">Unissex</a><a href="#">Carteiras</a><a href="#mais-vendidos">Mais Vendidas</a><a href="#consultoras">Atendimento</a><a href="#lis" class="drawer-accent">Falar com a Lia</a>
+  </div>
+  <p class="drawer-tagline">Carregue sua essência.</p>
+</nav>
+<label class="overlay" for="menu-chk"></label>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="header-inner">
+    <label class="burger" for="menu-chk" aria-label="Menu"><span></span><span></span></label>
+    <nav class="nav-left"><a href="#novidades">Novidades</a><a href="#categorias">Femininas</a><a href="#">Unissex</a><a href="#">Carteiras</a><a href="#mais-vendidos">Mais Vendidas</a></nav>
+    <a class="logo" href="#"><svg viewBox="0 0 100 70"><use href="#lima-icon"/></svg><span>LIMA</span></a>
+    <nav class="nav-right">
+      <a href="#consultoras">Atendimento</a>
+      <a href="#lis">Falar com a Lia</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></a>
+      <a href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg></a>
+    </nav>
+    <a class="bag-mobile" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg></a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero-section">
+  <div class="hero-media"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262589-1600-1600/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Lima Bolsas — Coleção 2026" id="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-anim="fade-up">Nova coleção · Couro legítimo 2026</p>
+    <h1 class="hero-title" data-anim="fade-up" data-delay="150">Carregue sua<br><em>essência</em></h1>
+    <a class="hero-btn" href="#novidades" data-anim="fade-up" data-delay="350"><span>Ver coleção</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+  </div>
+  <div class="hero-scroll-hint"><span>scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ============ CATEGORIAS CIRCULARES ============ -->
+<section class="section" id="categorias">
+  <div class="container">
+    <div class="section-label" data-anim="fade-up">Navegue por</div>
+    <h2 class="section-title" data-anim="fade-up" data-delay="100">Categorias</h2>
+    <div class="cat-circles">
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="100">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Tote Bags" loading="lazy"></div>
+        <span>Tote Bags</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="200">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/264285-1000-1000/Bolsa-Mini-Bag-Pequena-Bison-Caramelo---2000927---1.jpg" alt="Transversais" loading="lazy"></div>
+        <span>Transversais</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="300">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/261511-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---1.jpg" alt="Mochilas" loading="lazy"></div>
+        <span>Mochilas</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="400">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/261760-1000-1000/Bolsa-Satchel-Pequena-Lux-Preto-2000590---1.jpg" alt="Clutches" loading="lazy"></div>
+        <span>Clutches</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="500">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262565-1000-1000/Bolsa-Tiracolo-Pequena-Bison-Caramelo---2000931---1.jpg" alt="Pochetes" loading="lazy"></div>
+        <span>Pochetes</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="600">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/261716-1000-1000/Bolsa-Tiracolo-Pequena-Saara-Mousse---15005933---1.jpg" alt="Executivas" loading="lazy"></div>
+        <span>Executivas</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="700">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/261756-1000-1000/Bolsa-Tiracolo-Grande-Vipera-Frappe---10005372---1.jpg" alt="Carteiras" loading="lazy"></div>
+        <span>Carteiras</span>
+      </a>
+      <a class="cat-circle" href="#" data-anim="fade-up" data-delay="800">
+        <div class="cat-circle-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/159096-1000-1000/10006516_00000008_1.jpg" alt="Viagem" loading="lazy"></div>
+        <span>Viagem</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANNERS DUPLOS ============ -->
+<section class="section section--tight" id="banners-duo">
+  <div class="container">
+    <div class="duo-grid">
+      <a class="duo-card" href="#" data-anim="fade-up">
+        <img src="https://luzdalua.vtexassets.com/arquivos/ids/254744-1000-1000/Mini-Bag-Monograma-Ll-Mocca---42000013---1.jpg" alt="Bolsas em Couro" loading="lazy">
+        <div class="duo-overlay"></div>
+        <div class="duo-content"><span class="duo-label">Linha</span><h3>Bolsas em Couro</h3><span class="duo-cta">Ver modelos →</span></div>
+      </a>
+      <a class="duo-card" href="#" data-anim="fade-up" data-delay="150">
+        <img src="https://luzdalua.vtexassets.com/arquivos/ids/197496-1000-1000/2000590_00000003_1.jpg" alt="Mochilas & Viagem" loading="lazy">
+        <div class="duo-overlay"></div>
+        <div class="duo-content"><span class="duo-label">Essenciais</span><h3>Mochilas & Viagem</h3><span class="duo-cta">Ver modelos →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NOVIDADES (CARROSSEL COM HOVER DE IMAGEM) ============ -->
+<section class="section" id="novidades">
+  <div class="container">
+    <div class="section-label" data-anim="fade-up">Acabaram de chegar</div>
+    <div class="section-head">
+      <h2 class="section-title" data-anim="fade-up" data-delay="100">Novidades</h2>
+      <div class="carousel-nav" data-anim="fade-up" data-delay="200"><button class="carousel-btn" id="prev-btn" aria-label="Anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button><button class="carousel-btn" id="next-btn" aria-label="Próximo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="products-track" id="products-track">
+    <!-- Item 1 -->
+    <article class="pcard" data-anim="fade-up">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Bolsa Tote Caramelo" loading="lazy">
+        <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/262590-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---2.jpg" alt="Bolsa Tote Caramelo Detalhe" loading="lazy">
+        <span class="pcard-badge accent">Novidade</span><button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#8b4513"></span><span class="pcolor" style="--c:#1a1618"></span></div>
+      <div class="pcard-body"><h3>Bolsa Tote Caramelo</h3><p class="pcard-price">R$ 349,00</p><p class="pcard-inst">6x de R$ 58,17 s/ juros</p></div>
+    </article>
+    <!-- Item 2 -->
+    <article class="pcard" data-anim="fade-up" data-delay="80">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/264285-1000-1000/Bolsa-Mini-Bag-Pequena-Bison-Caramelo---2000927---1.jpg" alt="Mochila Urban Couro" loading="lazy">
+        <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/264286-1000-1000/Bolsa-Mini-Bag-Pequena-Bison-Caramelo---2000927---2.jpg" alt="Mochila Urban Couro Aberta" loading="lazy">
+        <span class="pcard-badge">Exclusivo</span><button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#2c2c2c"></span><span class="pcolor" style="--c:#b5854a"></span><span class="pcolor" style="--c:#5a3f3a"></span></div>
+      <div class="pcard-body"><h3>Mochila Urban Couro</h3><p class="pcard-price">R$ 429,00</p><p class="pcard-inst">6x de R$ 71,50 s/ juros</p></div>
+    </article>
+    <!-- Item 3 -->
+    <article class="pcard" data-anim="fade-up" data-delay="160">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261511-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---1.jpg" alt="Transversal Matelassê" loading="lazy">
+        <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/261512-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---3.jpg" alt="Transversal Matelassê Detalhe" loading="lazy">
+        <button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#f0ece8"></span><span class="pcolor" style="--c:#8b4513"></span></div>
+      <div class="pcard-body"><h3>Transversal Matelassê</h3><p class="pcard-price">R$ 219,00</p><p class="pcard-inst">4x de R$ 54,75 s/ juros</p></div>
+    </article>
+    <!-- Item 4 -->
+    <article class="pcard" data-anim="fade-up" data-delay="240">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261760-1000-1000/Bolsa-Satchel-Pequena-Lux-Preto-2000590---1.jpg" alt="Clutch Noite Dourada" loading="lazy">
+        <span class="pcard-badge warn">Últimas peças</span><button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#b5854a"></span><span class="pcolor" style="--c:#1a1618"></span></div>
+      <div class="pcard-body"><h3>Clutch Noite Dourada</h3><p class="pcard-price">R$ 259,00</p><p class="pcard-inst">4x de R$ 64,75 s/ juros</p></div>
+    </article>
+    <!-- Item 5 -->
+    <article class="pcard" data-anim="fade-up" data-delay="320">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/262565-1000-1000/Bolsa-Tiracolo-Pequena-Bison-Caramelo---2000931---1.jpg" alt="Bolsa Saco Artesanal" loading="lazy">
+        <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/262566-1000-1000/Bolsa-Tiracolo-Pequena-Bison-Caramelo---2000931---2.jpg" alt="Bolsa Saco Artesanal Uso" loading="lazy">
+        <button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#d4c4a8"></span><span class="pcolor" style="--c:#8b4513"></span><span class="pcolor" style="--c:#2c2c2c"></span></div>
+      <div class="pcard-body"><h3>Bolsa Saco Artesanal</h3><p class="pcard-price">R$ 189,00</p><p class="pcard-inst">4x de R$ 47,25 s/ juros</p></div>
+    </article>
+    <!-- Item 6 -->
+    <article class="pcard" data-anim="fade-up" data-delay="400">
+      <div class="pcard-img">
+        <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261716-1000-1000/Bolsa-Tiracolo-Pequena-Saara-Mousse---15005933---1.jpg" alt="Carteira Slim Premium" loading="lazy">
+        <button class="pcard-quick" aria-label="Ver rápido">👁</button>
+      </div>
+      <div class="pcard-colors"><span class="pcolor" style="--c:#1a1618"></span><span class="pcolor" style="--c:#8b4513"></span></div>
+      <div class="pcard-body"><h3>Carteira Slim Premium</h3><p class="pcard-price">R$ 129,00</p><p class="pcard-inst">2x de R$ 64,50 s/ juros</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EDITORIAL BANNER ============ -->
+<section class="editorial" id="editorial-banner">
+  <img src="https://luzdalua.vtexassets.com/arquivos/ids/262590-1600-1600/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---2.jpg" alt="Atendimento personalizado" loading="lazy">
+  <div class="editorial-overlay"></div>
+  <div class="editorial-content">
+    <p class="hero-eyebrow" data-anim="fade-up">Atendimento personalizado</p>
+    <h2 data-anim="fade-up" data-delay="150">Escolha pelo chat,<br><em>retire na loja.</em></h2>
+    <a class="hero-btn" href="#lis" data-anim="fade-up" data-delay="300"><span>Falar com a Lia</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+  </div>
+</section>
+
+<!-- ============ MAIS VENDIDOS (GRID EXPANDIDO 4 COLUNAS, 8 ITENS) ============ -->
+<section class="section section--alt" id="mais-vendidos">
+  <div class="container">
+    <div class="section-label" data-anim="fade-up">Favoritos da Marca</div>
+    <h2 class="section-title" data-anim="fade-up" data-delay="100">Mais <em>vendidos</em></h2>
+    
+    <div class="grid-4" id="grid-bestsellers">
+      <article class="pcard" data-anim="fade-up" data-delay="100">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261756-1000-1000/Bolsa-Tiracolo-Grande-Vipera-Frappe---10005372---1.jpg" alt="Bolsa Tote Executive" loading="lazy">
+          <span class="pcard-badge accent">Best seller</span><button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#8b4513"></span><span class="pcolor" style="--c:#1a1618"></span></div>
+        <div class="pcard-body"><h3>Bolsa Tote Executive</h3><p class="pcard-price">R$ 389,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="150">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/159096-1000-1000/10006516_00000008_1.jpg" alt="Bolsa Transversal City" loading="lazy">
+          <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/254744-1000-1000/Mini-Bag-Monograma-Ll-Mocca---42000013---1.jpg" alt="Bolsa Transversal City Costas" loading="lazy">
+          <span class="pcard-badge">-20%</span><button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#f0ece8"></span><span class="pcolor" style="--c:#8b4513"></span></div>
+        <div class="pcard-body"><h3>Bolsa Transversal City</h3><p class="pcard-price"><s class="old-price">R$ 349,00</s> R$ 279,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="200">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/254744-1000-1000/Mini-Bag-Monograma-Ll-Mocca---42000013---1.jpg" alt="Mochila Couro Natural" loading="lazy">
+          <button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#2c2c2c"></span><span class="pcolor" style="--c:#a0522d"></span><span class="pcolor" style="--c:#b5854a"></span></div>
+        <div class="pcard-body"><h3>Mochila Couro Natural</h3><p class="pcard-price">R$ 459,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="250">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/197496-1000-1000/2000590_00000003_1.jpg" alt="Bolsa Bucket Handmade" loading="lazy">
+          <span class="pcard-badge warn">Últimas 3</span><button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#d4c4a8"></span><span class="pcolor" style="--c:#8b4513"></span></div>
+        <div class="pcard-body"><h3>Bolsa Bucket Handmade</h3><p class="pcard-price">R$ 399,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="100">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261567-1000-1000/Bolsa-Tiracolo-Media-New-Ridge-Bege---2000680---1.jpg" alt="Pochete Couro Flex" loading="lazy">
+          <button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#1a1618"></span><span class="pcolor" style="--c:#b5854a"></span></div>
+        <div class="pcard-body"><h3>Pochete Couro Flex</h3><p class="pcard-price">R$ 199,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="150">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Bolsa Maxi Shopper" loading="lazy">
+          <button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#f0ece8"></span><span class="pcolor" style="--c:#2c2c2c"></span></div>
+        <div class="pcard-body"><h3>Bolsa Maxi Shopper</h3><p class="pcard-price">R$ 329,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="200">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/264285-1000-1000/Bolsa-Mini-Bag-Pequena-Bison-Caramelo---2000927---1.jpg" alt="Necessaire Viagem Set" loading="lazy">
+          <button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#2a2323"></span><span class="pcolor" style="--c:#b5854a"></span></div>
+        <div class="pcard-body"><h3>Necessaire Viagem Set</h3><p class="pcard-price">R$ 159,00</p></div>
+      </article>
+
+      <article class="pcard" data-anim="fade-up" data-delay="250">
+        <div class="pcard-img">
+          <img class="img-main" src="https://luzdalua.vtexassets.com/arquivos/ids/261511-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---1.jpg" alt="Bolsa Tiracolo Corrente" loading="lazy">
+          <img class="img-hover" src="https://luzdalua.vtexassets.com/arquivos/ids/261512-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---3.jpg" alt="Bolsa Tiracolo Detalhe" loading="lazy">
+          <button class="pcard-quick">👁</button>
+        </div>
+        <div class="pcard-colors"><span class="pcolor" style="--c:#1a1618"></span><span class="pcolor" style="--c:#b5854a"></span><span class="pcolor" style="--c:#d4c4a8"></span></div>
+        <div class="pcard-body"><h3>Bolsa Tiracolo Corrente</h3><p class="pcard-price">R$ 289,00</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FICHA DE PRODUTO (INTERATIVA COM CORES) ============ -->
+<section class="section" id="ficha-section">
+  <div class="container">
+    <div class="section-label" data-anim="fade-up">Destaque da coleção</div>
+    <h2 class="section-title" data-anim="fade-up" data-delay="100">A <em>bolsa</em></h2>
+    <div class="pdp-grid">
+      <div class="pdp-gallery" data-anim="fade-up" data-delay="150">
+        <div class="pdp-main-img" id="pdp-main-img"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Bolsa Principal" loading="lazy" id="pdp-photo"></div>
+        <div class="pdp-thumbs" id="pdp-thumbs">
+          <button class="pdp-thumb active" data-img="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262589-200-200/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" alt="Vista 1"></button>
+          <button class="pdp-thumb" data-img="https://luzdalua.vtexassets.com/arquivos/ids/262590-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---2.jpg"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262590-200-200/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---2.jpg" alt="Vista 2"></button>
+          <button class="pdp-thumb" data-img="https://luzdalua.vtexassets.com/arquivos/ids/262591-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---3.jpg"><img src="https://luzdalua.vtexassets.com/arquivos/ids/262591-200-200/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---3.jpg" alt="Vista 3"></button>
+        </div>
+      </div>
+      <div class="pdp-details" data-anim="fade-up" data-delay="300">
+        <span class="pdp-category">Feminino · Bolsas</span>
+        <h3 class="pdp-name">Bolsa Tote Caramelo</h3>
+        <p class="pdp-price">R$ 349,00</p>
+        <p class="pdp-installment">até 6x de R$ 58,17 sem juros · <strong>7% off no Pix</strong></p>
+        <p class="pdp-description">Design funcional em couro legítimo com acabamento artesanal. Espaço interno generoso com bolsos organizadores, forro premium e alça reforçada. Para quem busca estilo e praticidade no dia a dia.</p>
+        
+        <!-- O JS vai trocar a imagem principal com base no data-img da cor -->
+        <div class="pdp-option-group"><label class="pdp-label">Cor</label>
+          <div class="pdp-colors" id="color-selector">
+            <button class="color-btn active" style="--swatch:#8b4513" data-name="Caramelo" data-img="https://luzdalua.vtexassets.com/arquivos/ids/262589-1000-1000/Bolsa-Bella-Tiracolo-Media-Bison-Caramelo---2000926---1.jpg" aria-label="Caramelo"></button>
+            <button class="color-btn" style="--swatch:#1a1618" data-name="Preto" data-img="https://luzdalua.vtexassets.com/arquivos/ids/261760-1000-1000/Bolsa-Satchel-Pequena-Lux-Preto-2000590---1.jpg" aria-label="Preto"></button>
+            <button class="color-btn" style="--swatch:#d4c4a8" data-name="Areia" data-img="https://luzdalua.vtexassets.com/arquivos/ids/261511-1000-1000/Bolsa-Tiracolo-Media-Tramado-Marfim---2000263---1.jpg" aria-label="Areia"></button>
+            <button class="color-btn" style="--swatch:#a0522d" data-name="Conhaque" data-img="https://luzdalua.vtexassets.com/arquivos/ids/264285-1000-1000/Bolsa-Mini-Bag-Pequena-Bison-Caramelo---2000927---1.jpg" aria-label="Conhaque"></button>
+          </div>
+          <span class="pdp-color-name" id="color-name">Caramelo</span>
+        </div>
+        
+        <div class="pdp-option-group"><label class="pdp-label">Quantidade</label>
+          <div class="qty-control" id="qty-control"><button class="qty-btn" id="qty-minus">−</button><span class="qty-value" id="qty-value">1</span><button class="qty-btn" id="qty-plus">+</button></div>
+        </div>
+        
+        <div class="pdp-actions">
+          <button class="btn-primary" id="btn-comprar">Comprar agora</button>
+          <button class="btn-outline" id="btn-reservar">Reservar na loja</button>
+          <button class="btn-icon" id="btn-fav" aria-label="Favoritar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+        </div>
+        <div class="pdp-trust"><div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Compra segura</span></div><div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>Troca grátis 30 dias</span></div><div class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg><span>Parcele em 10x s/ juros</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSULTORAS ============ -->
+<section class="section section--alt" id="consultoras">
+  <div class="container">
+    <div class="section-label" data-anim="fade-up">Equipe</div>
+    <h2 class="section-title" data-anim="fade-up" data-delay="100">Nosso <em>atendimento</em></h2>
+    <p class="section-subtitle" data-anim="fade-up" data-delay="200">Atendimento especializado em bolsas e acessórios, na loja ou pelo WhatsApp</p>
+    <div class="team-grid">
+      <div class="team-card" data-anim="fade-up" data-delay="100"><div class="team-img"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=800&auto=format&fit=crop" alt="Amanda" loading="lazy"></div><div class="team-info"><h4>Amanda</h4><span class="team-role">Consultora de Bolsas</span><p>Ajuda você a encontrar a bolsa ideal para cada ocasião — do trabalho ao passeio.</p></div></div>
+      <div class="team-card" data-anim="fade-up" data-delay="250"><div class="team-img"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=800&auto=format&fit=crop" alt="Carla" loading="lazy"></div><div class="team-info"><h4>Carla</h4><span class="team-role">Personal Shopper</span><p>Combinações de bolsa + look completo a partir do que você já tem no guarda-roupa.</p></div></div>
+      <div class="team-card" data-anim="fade-up" data-delay="400"><div class="team-img"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?q=80&w=800&auto=format&fit=crop" alt="Rafaela" loading="lazy"></div><div class="team-info"><h4>Rafaela</h4><span class="team-role">Atendimento & Reservas</span><p>Cuida da sua reserva e garante que sua bolsa esteja pronta para retirada.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHAT LIA ============ -->
+<section class="section" id="lis">
+  <div class="container">
+    <div class="lis-grid">
+      <div class="lis-text" data-anim="fade-up">
+        <div class="section-label">Assistente virtual</div>
+        <h2 class="section-title">Conheça <em>a Lia</em>,<br>sua consultora digital.</h2>
+        <p class="lis-desc">Disponível a qualquer hora. Ela conhece cada modelo do nosso acervo, sugere bolsas para a sua necessidade e reserva seu pedido para retirada na loja.</p>
+        <a class="cta-link" href="#"><span>Iniciar conversa</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="chat-window" data-anim="fade-up" data-delay="200">
+        <div class="chat-header"><div class="chat-avatar"><svg viewBox="0 0 100 70"><use href="#lima-light"/></svg></div><div class="chat-header-info"><strong>Lia</strong><small><span class="status-dot"></span>Online agora</small></div></div>
+        <div class="chat-messages"><div class="msg msg--bot">Seja bem-vinda à Lima Bolsas ✨ Eu sou a Lia. Posso te ajudar a encontrar a bolsa ideal?</div><div class="msg msg--user">Procuro uma bolsa para usar no trabalho todo dia</div><div class="msg msg--bot">Ótima escolha! A nossa Bolsa Tote Caramelo em couro legítimo é perfeita para o dia a dia — tem espaço para notebook e organizadores internos. Quer que eu reserve para você?</div></div>
+        <div class="chat-input-area"><input type="text" placeholder="Escreva sua mensagem..." id="chat-input"><button id="chat-send"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter"><div class="container newsletter-inner" data-anim="fade-up"><svg viewBox="0 0 100 70" class="newsletter-icon"><use href="#lima-icon"/></svg><h2>Novidades em <em>primeira mão</em></h2><p>Novos modelos, lançamentos exclusivos e promoções direto no seu e-mail.</p><form class="newsletter-form" id="newsletter-form"><input type="email" placeholder="Seu melhor e-mail" required id="newsletter-email"><button type="submit" id="newsletter-submit">Inscrever-se</button></form></div></section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="footer-logo"><svg viewBox="0 0 100 70"><use href="#lima-icon"/></svg><span>LIMA</span></div><p class="footer-tagline">Carregue sua essência.</p><div class="footer-social"><a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></a></div></div>
+      <div class="footer-col"><h5>A loja</h5><ul><li>Rua Exemplo, 000 · Centro</li><li>Sua Cidade / UF</li><li>Seg a Sáb · 9h às 18h</li></ul></div>
+      <div class="footer-col"><h5>Institucional</h5><ul><li><a href="#">Sobre a Lima</a></li><li><a href="#">Política de Trocas</a></li><li><a href="#">Política de Privacidade</a></li><li><a href="#">Termos de Uso</a></li></ul></div>
+      <div class="footer-col"><h5>Fale conosco</h5><ul><li><a href="#">Instagram</a></li><li><a href="#">WhatsApp</a></li><li><a href="#">E-mail</a></li><li><a href="#">Como chegar</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Lima Bolsas · Design autêntico</span><span>Pix · Cartão em até 10x · Boleto</span></div>
+  </div>
+</footer>
+
+<a href="#lis" class="fab" title="Falar com a Lia"><svg viewBox="0 0 100 70"><use href="#lima-light"/></svg><div class="fab-ring"></div></a>
+<button class="back-top" id="back-top" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="script.js"></script>
+</body>
+</html>
